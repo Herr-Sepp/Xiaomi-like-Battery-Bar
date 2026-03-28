@@ -1,6 +1,6 @@
 # Xiaomi-like Battery Bar
 
-**Xiaomi-like Battery Bar** is a high-performance, minimalist recreation of the iconic battery style found in premium Xiaomi devices. It displays a sleek battery level bar at the very top of your screen, overlaying all other applications.
+**Xiaomi-like Battery Bar** is a high-performance, minimalist recreation of a battery style found in some Xiaomi devices. It displays a sleek battery level bar at the very top of your screen, overlaying all other applications.
 
 Designed as a modern "set it and forget it" tool, this version has no GUI and is controlled exclusively via Android Quick Settings.
 
