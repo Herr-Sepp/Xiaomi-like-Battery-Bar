@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Bar</string>
+    <string name="request_overlay_permisson">Please allow overlay permission to show the battery bar.</string>
+    <string name="msg_running_title">Battery Bar Service</string>
+    <string name="msg_running_text">The battery bar service is running.</string>
+    <string name="battery_bar_started">Battery Bar Started</string>
+    <string name="battery_bar_stopped">Battery Bar Stopped</string>
+</resources>
