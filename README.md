@@ -1,3 +1,5 @@
+![Xiaomi-like Battery Bar Banner](xiaomilikebatterybar.png)
+
 # Xiaomi-like Battery Bar
 
 **Xiaomi-like Battery Bar** is a high-performance, minimalist recreation of the iconic battery style found in premium Xiaomi devices. It displays a sleek battery level bar at the very top of your screen, overlaying all other applications.
@@ -14,10 +16,10 @@ Designed as a modern "set it and forget it" tool, this version has no GUI and is
 - **Ultra-Efficient Engine**: Uses screen-state awareness to completely pause battery listeners and animators when the screen is off, ensuring near-zero idle consumption.
 - **Code-Hardened (AppCompat-Free)**: Rebuilt using native Android components for the smallest possible memory footprint and instantaneous startup.
 - **Dynamic Color Coding**:
-    - <span style="color: #00FF00">■</span> **Green**: Charging / Full (with pulse)
-    - <span style="color: #FFA500">■</span> **Orange**: Battery Saver mode active
-    - <span style="color: #FF0000">■</span> **Red**: Battery level ≤ 20%
-    - <span style="color: #FFFFFF">■</span> **White**: Normal operation (> 20%)
+  - <span style="color: #00FF00">■</span> **Green**: Charging / Full (with pulse)
+  - <span style="color: #FFA500">■</span> **Orange**: Battery Saver mode active
+  - <span style="color: #FF0000">■</span> **Red**: Battery level ≤ 20%
+  - <span style="color: #FFFFFF">■</span> **White**: Normal operation (> 20%)
 - **High-Res Optimized**: Precisely tuned **1.5dp** thickness for a premium, integrated look that remains visible on QHD+ displays.
 
 ## Usage
